@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supplier Meeting Attendance</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f9fc;
+      margin: 0;
+      padding: 40px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #004a91;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .question {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin: 8px 0;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 10px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      background-color: #004a91;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #0066c2;
+    }
+
+    .footer-link {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .footer-link a {
+      color: #004a91;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .footer-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Supplier Meeting Attendance Form</h1>
+
+  <form id="supplierForm" action="mailto:osian.gatehouse@cardiff.gov.uk" method="POST" enctype="text/plain">
+    <div class="question">
+      <p><strong>Which meetings would you like to attend?</strong></p>
+      <label><input type="checkbox" name="Thursday 13th November - Cardiff - Flying Start">Thursday 13th November - Cardiff - Flying Start</label>
+      <label><input type="checkbox" name="Wednesday 12th November - MCC, TCBC, BGCBC - Teams">Wednesday 12th November - MCC, TCBC, BGCBC - Teams</label>
+      <label><input type="checkbox" name="Monday 24th November - Vale of Glamorgan - Civic Offices">Monday 24th November - Vale of Glamorgan - Civic Offices</label>
+    </div>
+
+    <div class="question">
+      <label for="companyName"><strong>Company Name</strong></label>
+      <input type="text" id="companyName" name="Company Name" required>
+    </div>
+
+    <div class="question">
+      <label for="attendees"><strong>Names and email addresses of attendees</strong></label>
+      <textarea id="attendees" name="Attendees" rows="4" required></textarea>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <div class="footer-link">
+    <p><a href="https://your-supplier-link.com" target="_blank">Click here to issue to suppliers</a></p>
+  </div>
+</body>
+</html>
